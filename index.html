@@ -1,0 +1,2384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hajia Kande's Collection | Premium African Fabrics London</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --royal-gold: #D4AF37;
+            --deep-emerald: #1B4D3E;
+            --burnt-sienna: #CC5500;
+            --royal-purple: #4A0E4E;
+            --ivory: #FFFFF0;
+            --london-grey: #2C3E50;
+            --shadda-blue: #4A90E2;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: #FAFAFA;
+            color: var(--london-grey);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, .serif {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .script {
+            font-family: 'Great Vibes', cursive;
+        }
+
+        /* Announcement Bar */
+        .announcement-bar {
+            background: linear-gradient(90deg, var(--deep-emerald), var(--royal-purple));
+            color: white;
+            text-align: center;
+            padding: 0.8rem;
+            font-size: 0.9rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .announcement-bar::before {
+            content: '📍 London Store Open: Mon-Sat 10AM-7PM | Worldwide Shipping Available';
+            display: inline-block;
+            animation: scroll 20s linear infinite;
+        }
+
+        @keyframes scroll {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+
+        /* Navigation */
+        nav {
+            background: white;
+            padding: 1rem 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+            border-bottom: 3px solid var(--royal-gold);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            color: var(--deep-emerald);
+            font-size: 1.8rem;
+            font-weight: 700;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo i {
+            color: var(--royal-gold);
+            font-size: 1.5rem;
+        }
+
+        .location-badge {
+            background: var(--royal-gold);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-left: 10px;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--london-grey);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+            position: relative;
+            font-size: 0.95rem;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--royal-gold);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-icons {
+            display: flex;
+            gap: 1.5rem;
+            color: var(--london-grey);
+            font-size: 1.2rem;
+            align-items: center;
+        }
+
+        .nav-icons i {
+            cursor: pointer;
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .nav-icons i:hover {
+            color: var(--royal-gold);
+            transform: scale(1.1);
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: var(--burnt-sienna);
+            color: white;
+            font-size: 0.7rem;
+            padding: 2px 6px;
+            border-radius: 50%;
+            font-weight: bold;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 85vh;
+            background: linear-gradient(135deg, rgba(27, 77, 62, 0.85), rgba(74, 14, 78, 0.85)), 
+                        url('https://images.unsplash.com/photo-1558171813-4c088753af8f?w=1920');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            padding: 0 2rem;
+            animation: fadeInUp 1s ease;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .hero .script {
+            font-size: 3rem;
+            color: var(--royal-gold);
+            display: block;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            opacity: 0.95;
+        }
+
+        .hero-location {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(255,255,255,0.2);
+            padding: 0.5rem 1.5rem;
+            border-radius: 30px;
+            margin-bottom: 2rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 1rem 2.5rem;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            border-radius: 5px;
+        }
+
+        .btn-primary {
+            background: var(--royal-gold);
+            color: white;
+            border: 2px solid var(--royal-gold);
+        }
+
+        .btn-primary:hover {
+            background: transparent;
+            color: var(--royal-gold);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(212, 175, 55, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: var(--deep-emerald);
+        }
+
+        /* Featured Categories */
+        .categories {
+            padding: 5rem 5%;
+            background: white;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: var(--deep-emerald);
+            margin-bottom: 0.5rem;
+        }
+
+        .section-header .script {
+            color: var(--burnt-sienna);
+            font-size: 2rem;
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .category-card {
+            position: relative;
+            height: 400px;
+            overflow: hidden;
+            border-radius: 15px;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+            border: 2px solid transparent;
+        }
+
+        .category-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--royal-gold);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+
+        .category-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .category-card:hover img {
+            transform: scale(1.1);
+        }
+
+        .category-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+            padding: 2.5rem 2rem;
+            color: white;
+        }
+
+        .category-overlay h3 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+            color: var(--royal-gold);
+        }
+
+        .category-overlay p {
+            font-size: 1rem;
+            opacity: 0.9;
+            margin-bottom: 1rem;
+        }
+
+        .category-price {
+            display: inline-block;
+            background: var(--royal-gold);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        /* Products Section */
+        .products {
+            padding: 5rem 5%;
+            background: linear-gradient(to bottom, #f8f9fa, #ffffff);
+        }
+
+        .filter-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 0.8rem 2rem;
+            border: 2px solid var(--deep-emerald);
+            background: transparent;
+            color: var(--deep-emerald);
+            cursor: pointer;
+            border-radius: 30px;
+            transition: all 0.3s;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .filter-btn.active, .filter-btn:hover {
+            background: var(--deep-emerald);
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(27, 77, 62, 0.3);
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2.5rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+            position: relative;
+            border: 1px solid #eee;
+        }
+
+        .product-card:hover {
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+            transform: translateY(-5px);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: var(--burnt-sienna);
+            color: white;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            z-index: 2;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .product-badge.new {
+            background: var(--shadda-blue);
+        }
+
+        .product-badge.limited {
+            background: var(--royal-purple);
+        }
+
+        .product-image {
+            position: relative;
+            height: 350px;
+            overflow: hidden;
+            background: #f5f5f5;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.08);
+        }
+
+        .quick-actions {
+            position: absolute;
+            bottom: -60px;
+            left: 0;
+            right: 0;
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            padding: 1.5rem;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            transition: bottom 0.3s;
+        }
+
+        .product-card:hover .quick-actions {
+            bottom: 0;
+        }
+
+        .action-btn {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            border: none;
+            background: white;
+            color: var(--deep-emerald);
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+        }
+
+        .action-btn:hover {
+            background: var(--royal-gold);
+            color: white;
+            transform: scale(1.1);
+        }
+
+        .product-info {
+            padding: 1.8rem;
+        }
+
+        .product-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.8rem;
+        }
+
+        .product-category {
+            color: var(--burnt-sienna);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 700;
+        }
+
+        .product-origin {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 0.8rem;
+            color: #666;
+        }
+
+        .product-name {
+            font-size: 1.2rem;
+            margin-bottom: 0.8rem;
+            color: var(--london-grey);
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        .product-description {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 1rem;
+            line-height: 1.5;
+        }
+
+        .product-price-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        .price-display {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .current-price {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: var(--deep-emerald);
+        }
+
+        .old-price {
+            text-decoration: line-through;
+            color: #999;
+            font-size: 1rem;
+        }
+
+        .stock-status {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .in-stock { color: #27ae60; }
+        .low-stock { color: #f39c12; }
+        .out-stock { color: #e74c3c; }
+
+        .product-footer {
+            display: flex;
+            gap: 10px;
+        }
+
+        .btn-add-cart {
+            flex: 1;
+            padding: 0.8rem;
+            background: var(--deep-emerald);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .btn-add-cart:hover {
+            background: var(--royal-gold);
+        }
+
+        .btn-order-now {
+            flex: 1;
+            padding: 0.8rem;
+            background: var(--burnt-sienna);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .btn-order-now:hover {
+            background: var(--royal-purple);
+        }
+
+        /* Admin Panel */
+        .admin-panel {
+            position: fixed;
+            right: -320px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 300px;
+            background: white;
+            box-shadow: -5px 0 30px rgba(0,0,0,0.15);
+            padding: 2rem;
+            border-radius: 15px 0 0 15px;
+            transition: right 0.3s;
+            z-index: 999;
+            border: 3px solid var(--royal-gold);
+        }
+
+        .admin-panel.open {
+            right: 0;
+        }
+
+        .admin-toggle {
+            position: absolute;
+            left: -50px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: var(--royal-gold);
+            color: white;
+            width: 50px;
+            height: 100px;
+            border: none;
+            border-radius: 15px 0 0 15px;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            font-size: 1.2rem;
+            box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+        }
+
+        .admin-toggle span {
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+            font-size: 0.8rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .admin-panel h3 {
+            margin-bottom: 0.5rem;
+            color: var(--deep-emerald);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .admin-panel p {
+            font-size: 0.85rem;
+            color: #666;
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.2rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--london-grey);
+        }
+
+        .form-group select,
+        .form-group input {
+            width: 100%;
+            padding: 0.8rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-group select:focus,
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--royal-gold);
+        }
+
+        .update-btn {
+            width: 100%;
+            padding: 1rem;
+            background: linear-gradient(135deg, var(--deep-emerald), var(--royal-purple));
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .update-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(27, 77, 62, 0.3);
+        }
+
+        .price-history {
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #eee;
+            font-size: 0.85rem;
+            color: #666;
+        }
+
+        /* Chatbot */
+        .chatbot-container {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+        }
+
+        .chat-window {
+            position: absolute;
+            bottom: 90px;
+            right: 0;
+            width: 380px;
+            height: 550px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            display: none;
+            flex-direction: column;
+            overflow: hidden;
+            border: 3px solid var(--royal-gold);
+        }
+
+        .chat-window.open {
+            display: flex;
+            animation: slideUp 0.3s ease;
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .chat-header {
+            background: linear-gradient(135deg, var(--deep-emerald), var(--royal-purple));
+            color: white;
+            padding: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .chat-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--royal-gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2rem;
+            border: 3px solid white;
+        }
+
+        .chat-header-info h4 {
+            margin-bottom: 0.2rem;
+            font-size: 1.1rem;
+        }
+
+        .chat-header-info span {
+            font-size: 0.85rem;
+            opacity: 0.9;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background: #2ecc71;
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .close-chat {
+            margin-left: auto;
+            background: rgba(255,255,255,0.2);
+            border: none;
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .close-chat:hover {
+            background: rgba(255,255,255,0.3);
+            transform: rotate(90deg);
+        }
+
+        .chat-messages {
+            flex: 1;
+            padding: 1.5rem;
+            overflow-y: auto;
+            background: #f8f9fa;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .message {
+            max-width: 85%;
+            padding: 1rem;
+            border-radius: 15px;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            animation: messageSlide 0.3s ease;
+        }
+
+        @keyframes messageSlide {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .message.bot {
+            background: white;
+            border: 1px solid #e0e0e0;
+            border-bottom-left-radius: 5px;
+            align-self: flex-start;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .message.user {
+            background: var(--deep-emerald);
+            color: white;
+            border-bottom-right-radius: 5px;
+            margin-left: auto;
+        }
+
+        .message-time {
+            font-size: 0.75rem;
+            opacity: 0.7;
+            margin-top: 5px;
+            display: block;
+        }
+
+        .quick-replies {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .quick-reply {
+            background: rgba(212, 175, 55, 0.1);
+            border: 1px solid var(--royal-gold);
+            color: var(--deep-emerald);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .quick-reply:hover {
+            background: var(--royal-gold);
+            color: white;
+        }
+
+        .chat-input {
+            padding: 1.5rem;
+            border-top: 1px solid #e0e0e0;
+            display: flex;
+            gap: 0.8rem;
+            background: white;
+        }
+
+        .chat-input input {
+            flex: 1;
+            padding: 1rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 30px;
+            outline: none;
+            font-size: 0.95rem;
+            transition: border-color 0.3s;
+        }
+
+        .chat-input input:focus {
+            border-color: var(--royal-gold);
+        }
+
+        .send-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--royal-gold);
+            border: none;
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+        }
+
+        .send-btn:hover {
+            transform: scale(1.1) rotate(15deg);
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+        }
+
+        .chatbot-button {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--deep-emerald), var(--royal-purple));
+            color: white;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            transition: all 0.3s;
+            position: relative;
+            border: 4px solid white;
+        }
+
+        .chatbot-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+        }
+
+        .chatbot-button::after {
+            content: '1';
+            position: absolute;
+            top: -5px;
+            right: -5px;
+            background: var(--burnt-sienna);
+            color: white;
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            font-weight: bold;
+            border: 2px solid white;
+        }
+
+        /* Order Modal */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.7);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+            backdrop-filter: blur(5px);
+        }
+
+        .modal-overlay.active {
+            display: flex;
+            animation: fadeIn 0.3s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .modal-content {
+            background: white;
+            border-radius: 20px;
+            max-width: 600px;
+            width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+            box-shadow: 0 25px 80px rgba(0,0,0,0.3);
+        }
+
+        .modal-header {
+            background: linear-gradient(135deg, var(--deep-emerald), var(--royal-purple));
+            color: white;
+            padding: 2rem;
+            border-radius: 20px 20px 0 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .modal-header h2 {
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .close-modal {
+            background: rgba(255,255,255,0.2);
+            border: none;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2rem;
+            transition: all 0.3s;
+        }
+
+        .close-modal:hover {
+            background: rgba(255,255,255,0.3);
+            transform: rotate(90deg);
+        }
+
+        .modal-body {
+            padding: 2rem;
+        }
+
+        .order-product-summary {
+            display: flex;
+            gap: 1.5rem;
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            border: 2px solid var(--royal-gold);
+        }
+
+        .order-product-image {
+            width: 100px;
+            height: 100px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        .order-product-details h3 {
+            color: var(--deep-emerald);
+            margin-bottom: 0.5rem;
+        }
+
+        .order-product-details p {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .order-form .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .order-form .form-group {
+            margin-bottom: 1.2rem;
+        }
+
+        .order-form label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+            color: var(--london-grey);
+            font-size: 0.9rem;
+        }
+
+        .order-form input,
+        .order-form select,
+        .order-form textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: all 0.3s;
+            font-family: inherit;
+        }
+
+        .order-form input:focus,
+        .order-form select:focus,
+        .order-form textarea:focus {
+            outline: none;
+            border-color: var(--royal-gold);
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+        }
+
+        .quantity-selector {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .qty-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 2px solid var(--royal-gold);
+            background: white;
+            color: var(--deep-emerald);
+            cursor: pointer;
+            font-size: 1.2rem;
+            transition: all 0.3s;
+        }
+
+        .qty-btn:hover {
+            background: var(--royal-gold);
+            color: white;
+        }
+
+        .qty-display {
+            font-size: 1.2rem;
+            font-weight: bold;
+            min-width: 40px;
+            text-align: center;
+        }
+
+        .order-total-box {
+            background: linear-gradient(135deg, var(--deep-emerald), var(--royal-purple));
+            color: white;
+            padding: 1.5rem;
+            border-radius: 15px;
+            margin: 2rem 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .order-total-box .total-label {
+            font-size: 1.1rem;
+        }
+
+        .order-total-box .total-amount {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--royal-gold);
+        }
+
+        .submit-order-btn {
+            width: 100%;
+            padding: 1.2rem;
+            background: var(--burnt-sienna);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .submit-order-btn:hover {
+            background: var(--royal-purple);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        /* Features Section */
+        .features {
+            padding: 5rem 5%;
+            background: white;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .feature {
+            text-align: center;
+            padding: 2rem;
+            border-radius: 15px;
+            transition: all 0.3s;
+        }
+
+        .feature:hover {
+            background: #f8f9fa;
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--royal-gold), var(--burnt-sienna));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 2rem;
+            color: white;
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+        }
+
+        .feature h3 {
+            color: var(--deep-emerald);
+            margin-bottom: 0.8rem;
+            font-size: 1.3rem;
+        }
+
+        .feature p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* London Location Section */
+        .location-section {
+            padding: 5rem 5%;
+            background: linear-gradient(135deg, var(--london-grey), #1a252f);
+            color: white;
+            text-align: center;
+        }
+
+        .location-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .location-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--royal-gold);
+        }
+
+        .location-details {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .location-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .location-item i {
+            color: var(--royal-gold);
+            font-size: 1.5rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark-bg);
+            color: white;
+            padding: 4rem 5% 2rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h3 {
+            color: var(--royal-gold);
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-section a {
+            color: #aaa;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--royal-gold);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+            font-size: 1.2rem;
+        }
+
+        .social-links a:hover {
+            background: var(--royal-gold);
+            transform: translateY(-5px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #333;
+            color: #666;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .payment-methods {
+            display: flex;
+            gap: 1rem;
+            font-size: 2rem;
+        }
+
+        /* Notification */
+        .notification {
+            position: fixed;
+            top: 100px;
+            right: -400px;
+            background: white;
+            color: var(--deep-emerald);
+            padding: 1.5rem 2rem;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            transition: right 0.4s;
+            z-index: 3000;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            border-left: 5px solid var(--royal-gold);
+            max-width: 350px;
+        }
+
+        .notification.show {
+            right: 20px;
+        }
+
+        .notification.error {
+            border-left-color: #e74c3c;
+            color: #e74c3c;
+        }
+
+        .notification.success {
+            border-left-color: #27ae60;
+            color: #27ae60;
+        }
+
+        .notification-icon {
+            font-size: 1.5rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .hero .script {
+                font-size: 2rem;
+            }
+            
+            .category-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .chat-window {
+                width: 95vw;
+                right: -10px;
+                height: 500px;
+            }
+            
+            .admin-panel {
+                width: 280px;
+            }
+            
+            .order-form .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Loading Animation */
+        .loading {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255,255,255,.3);
+            border-radius: 50%;
+            border-top-color: white;
+            animation: spin 1s ease-in-out infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-crown"></i>
+                Hajia Kande's
+                <span class="location-badge">
+                    <i class="fas fa-map-marker-alt"></i> London
+                </span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#fabrics">Fabrics</a></li>
+                <li><a href="#shedda">Shedda</a></li>
+                <li><a href="#lace">Lace</a></li>
+                <li><a href="#veils">Veils</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <i class="fas fa-search" title="Search"></i>
+                <i class="fas fa-user" title="Account"></i>
+                <i class="fas fa-heart" title="Wishlist"></i>
+                <i class="fas fa-shopping-bag" onclick="toggleCart()" title="Cart">
+                    <span class="cart-count" id="cartCount">0</span>
+                </i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="script">Elegance & Heritage</span>
+            <h1>Hajia Kande's Collection</h1>
+            <div class="hero-location">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Premium African Fabrics in the Heart of London</span>
+            </div>
+            <p>Authentic Shedda, exquisite Lace, Getzner brocade, and luxury veils for the discerning Muslim woman. Serving London's African and Islamic fashion community since 2010.</p>
+            <div class="cta-buttons">
+                <a href="#fabrics" class="btn btn-primary">
+                    <i class="fas fa-shopping-bag"></i> Shop Collection
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <i class="fas fa-store"></i> Visit Our Store
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories" id="collections">
+        <div class="section-header">
+            <h2>Our Signature Collections</h2>
+            <span class="script">Curated in London</span>
+        </div>
+        <div class="category-grid">
+            <div class="category-card" onclick="filterProducts('shedda')">
+                <img src="https://kimi-web-img.moonshot.cn/img/sc04.alicdn.com/3d212f9fd16a0f09db769930733a36da0eca17a6.jpg" alt="Shedda Fabric">
+                <div class="category-overlay">
+                    <h3>Premium Shedda</h3>
+                    <p>Authentic Bazin Riche & Shadda Brocade from Germany</p>
+                    <span class="category-price">From £45/yard</span>
+                </div>
+            </div>
+            <div class="category-card" onclick="filterProducts('lace')">
+                <img src="https://kimi-web-img.moonshot.cn/img/images-na.ssl-images-amazon.com/4e381bf1426adf9425cce71aead3934addb8e52c.jpg" alt="Lace Fabric">
+                <div class="category-overlay">
+                    <h3>Luxury Lace</h3>
+                    <p>Swiss Voile & French Lace with Gold Embroidery</p>
+                    <span class="category-price">From £65/yard</span>
+                </div>
+            </div>
+            <div class="category-card" onclick="filterProducts('getzner')">
+                <img src="https://kimi-web-img.moonshot.cn/img/cdn.shopify.com/54b4b79b59c2c388465ea7fe235ca9a9fc38cc56.png" alt="Getzner Brocade">
+                <div class="category-overlay">
+                    <h3>Getzner Brocade</h3>
+                    <p>Austrian Quality Cotton Brocade for Special Occasions</p>
+                    <span class="category-price">From £85/yard</span>
+                </div>
+            </div>
+            <div class="category-card" onclick="filterProducts('veil')">
+                <img src="https://kimi-web-img.moonshot.cn/img/i.ebayimg.com/a024434451d14f4e736d58b1e45c312533cd94a1.jpg" alt="Chiffon Hijab">
+                <div class="category-overlay">
+                    <h3>Modest Veils</h3>
+                    <p>Premium Chiffon, Silk & Cotton Hijabs</p>
+                    <span class="category-price">From £15/piece</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="fabrics">
+        <div class="section-header">
+            <h2>Featured Fabrics</h2>
+            <span class="script">Handpicked for You</span>
+        </div>
+        
+        <div class="filter-tabs">
+            <button class="filter-btn active" onclick="filterProducts('all')">All Collections</button>
+            <button class="filter-btn" onclick="filterProducts('shedda')">Shedda/Shadda</button>
+            <button class="filter-btn" onclick="filterProducts('lace')">Swiss Lace</button>
+            <button class="filter-btn" onclick="filterProducts('getzner')">Getzner</button>
+            <button class="filter-btn" onclick="filterProducts('wax')">Wax Prints</button>
+            <button class="filter-btn" onclick="filterProducts('veil')">Veils</button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+            <!-- Products dynamically loaded here -->
+        </div>
+    </section>
+
+    <!-- London Location Info -->
+    <section class="location-section" id="contact">
+        <div class="location-content">
+            <h2><i class="fas fa-store"></i> Visit Our London Store</h2>
+            <p>Experience the textures and colors in person. Located in the heart of London's vibrant fabric district.</p>
+            <div class="location-details">
+                <div class="location-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>123 Brixton Market, London SW9 8LD</span>
+                </div>
+                <div class="location-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Mon-Sat: 10AM - 7PM | Sun: 12PM - 5PM</span>
+                </div>
+                <div class="location-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+44 20 1234 5678</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="feature">
+            <div class="feature-icon">
+                <i class="fas fa-shipping-fast"></i>
+            </div>
+            <h3>UK & EU Shipping</h3>
+            <p>Next-day delivery available across London and 2-3 days for rest of UK/Europe</p>
+        </div>
+        <div class="feature">
+            <div class="feature-icon">
+                <i class="fas fa-certificate"></i>
+            </div>
+            <h3>Authentic Guaranteed</h3>
+            <p>Direct imports from Austria, Germany, Switzerland and West Africa</p>
+        </div>
+        <div class="feature">
+            <div class="feature-icon">
+                <i class="fas fa-mosque"></i>
+            </div>
+            <h3>Modest Fashion</h3>
+            <p>Specializing in Islamic appropriate fabrics and veil materials</p>
+        </div>
+        <div class="feature">
+            <div class="feature-icon">
+                <i class="fas fa-users"></i>
+            </div>
+            <h3>Expert Advice</h3>
+            <p>Personal consultation available for wedding and event styling</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Hajia Kande's Collection</h3>
+                <p>London's premier destination for premium African fabrics, Shedda, Lace, and modest Islamic fashion. Serving the community with authentic quality since 2010.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Collections</h3>
+                <ul>
+                    <li><i class="fas fa-chevron-right"></i> <a href="#">Shedda & Bazin</a></li>
+                    <li><i class="fas fa-chevron-right"></i> <a href="#">Swiss Lace</a></li>
+                    <li><i class="fas fa-chevron-right"></i> <a href="#">Getzner Brocade</a></li>
+                    <li><i class="fas fa-chevron-right"></i> <a href="#">Wax Prints</a></li>
+                    <li><i class="fas fa-chevron-right"></i> <a href="#">Veils & Hijabs</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Customer Care</h3>
+                <ul>
+                    <li><i class="fas fa-chevron-right"></i> <a href="#">Shipping Policy</a></li>
+                    <li><i class="fas fa-chevron-right"></i> <a href="#">Returns & Exchanges</a></li>
+                    <li><i class="fas fa-chevron-right"></i> <a href="#">Size Guide</a></li>
+                    <li><i class="fas fa-chevron-right"></i> <a href="#">Wholesale Inquiries</a></li>
+                    <li><i class="fas fa-chevron-right"></i> <a href="#">Book Appointment</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Brixton Market, London SW9 8LD</li>
+                    <li><i class="fas fa-phone"></i> +44 20 1234 5678</li>
+                    <li><i class="fas fa-envelope"></i> info@hajiakandes.co.uk</li>
+                    <li><i class="fas fa-clock"></i> Open 6 days a week</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Hajia Kande's Collection London. All rights reserved.</p>
+            <div class="payment-methods">
+                <i class="fab fa-cc-visa"></i>
+                <i class="fab fa-cc-mastercard"></i>
+                <i class="fab fa-cc-paypal"></i>
+                <i class="fab fa-cc-apple-pay"></i>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Admin Panel (Price Management) -->
+    <div class="admin-panel" id="adminPanel">
+        <button class="admin-toggle" onclick="toggleAdmin()" title="Staff Price Management">
+            <i class="fas fa-cog fa-spin"></i>
+            <span>ADMIN</span>
+        </button>
+        <h3><i class="fas fa-lock"></i> Price Manager</h3>
+        <p>Real-time inventory and pricing updates</p>
+        
+        <div class="form-group">
+            <label>Select Fabric</label>
+            <select id="adminProductSelect">
+                <!-- Populated by JS -->
+            </select>
+        </div>
+        
+        <div class="form-group">
+            <label>New Price (£)</label>
+            <input type="number" id="newPrice" step="0.01" placeholder="0.00">
+        </div>
+        
+        <div class="form-group">
+            <label>Stock Status</label>
+            <select id="stockStatus">
+                <option value="in">✓ In Stock</option>
+                <option value="low">⚠ Low Stock</option>
+                <option value="out">✗ Out of Stock</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Special Badge</label>
+            <select id="productBadge">
+                <option value="">None</option>
+                <option value="New">New Arrival</option>
+                <option value="Sale">Sale</option>
+                <option value="Limited">Limited Edition</option>
+            </select>
+        </div>
+        
+        <button class="update-btn" onclick="updateProduct()">
+            <i class="fas fa-sync-alt"></i> Update Live
+        </button>
+        
+        <div class="price-history">
+            <i class="fas fa-info-circle"></i> Changes reflect immediately across all customer sessions
+        </div>
+    </div>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container">
+        <div class="chat-window" id="chatWindow">
+            <div class="chat-header">
+                <div class="chat-avatar">HK</div>
+                <div class="chat-header-info">
+                    <h4>Hajia Kande</h4>
+                    <span><span class="status-dot"></span> Online - London Store</span>
+                </div>
+                <button class="close-chat" onclick="toggleChat()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot">
+                    As-salamu alaykum! 🌙 Welcome to Hajia Kande's Collection London. I'm here to help you find the perfect fabric. Are you looking for Shedda, Lace, or perhaps Getzner brocade for a special occasion?
+                    <span class="message-time">Just now</span>
+                    <div class="quick-replies">
+                        <span class="quick-reply" onclick="quickReply('Shedda prices')">Shedda prices</span>
+                        <span class="quick-reply" onclick="quickReply('Lace collection')">Lace collection</span>
+                        <span class="quick-reply" onclick="quickReply('Store location')">Store location</span>
+                    </div>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="chatInput" placeholder="Type your message..." onkeypress="handleChatKeypress(event)">
+                <button class="send-btn" onclick="sendMessage()">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+        <button class="chatbot-button" id="chatButton" onclick="toggleChat()">
+            <i class="fas fa-comments"></i>
+        </button>
+    </div>
+
+    <!-- Order Modal -->
+    <div class="modal-overlay" id="orderModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2><i class="fas fa-shopping-bag"></i> Place Order</h2>
+                <button class="close-modal" onclick="closeOrderModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="order-product-summary" id="orderSummary">
+                    <!-- Product info inserted here -->
+                </div>
+                
+                <form class="order-form" onsubmit="submitOrder(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>First Name *</label>
+                            <input type="text" required placeholder="Amina">
+                        </div>
+                        <div class="form-group">
+                            <label>Last Name *</label>
+                            <input type="text" required placeholder="Mohammed">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Email Address *</label>
+                        <input type="email" required placeholder="amina@example.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Phone Number *</label>
+                        <input type="tel" required placeholder="+44 7123 456789">
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Quantity (Yards) *</label>
+                            <div class="quantity-selector">
+                                <button type="button" class="qty-btn" onclick="changeQty(-1)">-</button>
+                                <span class="qty-display" id="qtyDisplay">1</span>
+                                <button type="button" class="qty-btn" onclick="changeQty(1)">+</button>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Collection Method</label>
+                            <select id="collectionMethod" onchange="updateTotal()">
+                                <option value="shipping">Shipping (+£5)</option>
+                                <option value="pickup">Store Pickup (Free)</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group" id="addressGroup">
+                        <label>Shipping Address *</label>
+                        <textarea rows="3" required placeholder="Enter your full address"></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Special Requests</label>
+                        <textarea rows="2" placeholder="Color preferences, matching accessories needed, etc."></textarea>
+                    </div>
+                    
+                    <div class="order-total-box">
+                        <span class="total-label">Total Amount:</span>
+                        <span class="total-amount" id="modalTotal">£0.00</span>
+                    </div>
+                    
+                    <button type="submit" class="submit-order-btn">
+                        <i class="fas fa-check-circle"></i> Confirm Order
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification -->
+    <div class="notification" id="notification">
+        <i class="fas fa-check-circle notification-icon"></i>
+        <div>
+            <strong id="notificationTitle">Success</strong>
+            <p id="notificationText">Operation completed</p>
+        </div>
+    </div>
+
+    <script>
+        // Product Database with London Pricing (£)
+        let products = [
+            {
+                id: 1,
+                name: "Premium German Shedda",
+                category: "shedda",
+                price: 45.00,
+                oldPrice: 55.00,
+                image: "https://kimi-web-img.moonshot.cn/img/sc04.alicdn.com/3d212f9fd16a0f09db769930733a36da0eca17a6.jpg",
+                stock: "in",
+                badge: "Best Seller",
+                origin: "Germany",
+                description: "Authentic Bazin Riche with intricate brocade patterns. Perfect for boubou and agbada."
+            },
+            {
+                id: 2,
+                name: "Swiss Voile Lace Gold",
+                category: "lace",
+                price: 85.00,
+                oldPrice: 100.00,
+                image: "https://kimi-web-img.moonshot.cn/img/images-na.ssl-images-amazon.com/4e381bf1426adf9425cce71aead3934addb8e52c.jpg",
+                stock: "in",
+                badge: "Sale",
+                origin: "Switzerland",
+                description: "High-quality Swiss lace with gold embroidery. Ideal for wedding outfits and special events."
+            },
+            {
+                id: 3,
+                name: "Getzner Royal Brocade",
+                category: "getzner",
+                price: 120.00,
+                oldPrice: null,
+                image: "https://kimi-web-img.moonshot.cn/img/cdn.shopify.com/54b4b79b59c2c388465ea7fe235ca9a9fc38cc56.png",
+                stock: "low",
+                badge: "Premium",
+                origin: "Austria",
+                description: "Luxury Austrian cotton brocade. Rich texture and lasting quality for grand occasions."
+            },
+            {
+                id: 4,
+                name: "Premium Chiffon Hijab Set",
+                category: "veil",
+                price: 25.00,
+                oldPrice: 30.00,
+                image: "https://kimi-web-img.moonshot.cn/img/i.ebayimg.com/a024434451d14f4e736d58b1e45c312533cd94a1.jpg",
+                stock: "in",
+                badge: "New",
+                origin: "UAE",
+                description: "Soft chiffon hijabs in various colors. Includes undercap and pins set."
+            },
+            {
+                id: 5,
+                name: "African Wax Print Holland",
+                category: "wax",
+                price: 35.00,
+                oldPrice: null,
+                image: "https://kimi-web-img.moonshot.cn/img/blogger.googleusercontent.com/60d846c737de50da8b7c232f712a9a91b870aecf.jpg",
+                stock: "in",
+                badge: null,
+                origin: "Netherlands",
+                description: "Original Vlisco wax print. 6 yards per piece. Vibrant colors and authentic designs."
+            },
+            {
+                id: 6,
+                name: "Purple Getzner Brocade",
+                category: "getzner",
+                price: 135.00,
+                oldPrice: 150.00,
+                image: "https://kimi-web-img.moonshot.cn/img/cdn.shopify.com/f75661efdb4f9c12f62b17352c3246b30dc5aaf8.jpg",
+                stock: "in",
+                badge: "Limited",
+                origin: "Austria",
+                description: "Stunning purple brocade with geometric patterns. Limited stock available."
+            },
+            {
+                id: 7,
+                name: "French Lace Border",
+                category: "lace",
+                price: 95.00,
+                oldPrice: null,
+                image: "https://kimi-web-img.moonshot.cn/img/s.alicdn.com/3ecb1b9a7221494954fd4d64705cbe5b376d23df.jpg",
+                stock: "in",
+                badge: null,
+                origin: "France",
+                description: "Elegant French lace with detailed border work. Perfect for aso-ebi and celebrations."
+            },
+            {
+                id: 8,
+                name: "Raw Silk George Wrapper",
+                category: "shedda",
+                price: 75.00,
+                oldPrice: 90.00,
+                image: "https://kimi-web-img.moonshot.cn/img/ae01.alicdn.com/9a02edd2c6d333c82e2fb889c2d08c47c0229718.jpg",
+                stock: "low",
+                badge: "Popular",
+                origin: "India",
+                description: "High-quality raw silk george with blouse piece. Traditional wrapper for elegant styling."
+            },
+            {
+                id: 9,
+                name: "Ankara Supreme Collection",
+                category: "wax",
+                price: 40.00,
+                oldPrice: null,
+                image: "https://kimi-web-img.moonshot.cn/img/i5.walmartimages.com/6da680eb9d4003b8c289e933cfd414cb4d4f3bf5.jpeg",
+                stock: "in",
+                badge: "New",
+                origin: "West Africa",
+                description: "Premium African print fabric. 100% cotton, perfect for dresses and skirts."
+            },
+            {
+                id: 10,
+                name: "Silk Prayer Veil",
+                category: "veil",
+                price: 35.00,
+                oldPrice: null,
+                image: "https://kimi-web-img.moonshot.cn/img/www.shopteda.com/13c08c5ebf70a967043956f0f28571030724383c.jpg",
+                stock: "in",
+                badge: null,
+                origin: "Turkey",
+                description: "Luxurious silk prayer veil. Soft, lightweight and perfect for daily prayers."
+            }
+        ];
+
+        let cart = [];
+        let currentOrderProduct = null;
+        let orderQuantity = 1;
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            renderProducts();
+            populateAdminSelect();
+            loadChatHistory();
+        });
+
+        // Render Products
+        function renderProducts(filter = 'all') {
+            const grid = document.getElementById('productGrid');
+            grid.innerHTML = '';
+            
+            const filtered = filter === 'all' ? products : products.filter(p => p.category === filter);
+            
+            filtered.forEach(product => {
+                const card = createProductCard(product);
+                grid.appendChild(card);
+            });
+        }
+
+        function createProductCard(product) {
+            const card = document.createElement('div');
+            card.className = 'product-card';
+            card.innerHTML = `
+                ${product.badge ? `<span class="product-badge ${product.badge.toLowerCase().replace(' ', '-')}">${product.badge}</span>` : ''}
+                <div class="product-image">
+                    <img src="${product.image}" alt="${product.name}" loading="lazy" onerror="this.src='https://via.placeholder.com/400x400?text=${encodeURIComponent(product.name)}'">
+                    <div class="quick-actions">
+                        <button class="action-btn" onclick="quickView(${product.id})" title="Quick View">
+                            <i class="fas fa-eye"></i>
+                        </button>
+                        <button class="action-btn" onclick="addToCart(${product.id})" title="Add to Cart">
+                            <i class="fas fa-shopping-cart"></i>
+                        </button>
+                        <button class="action-btn" onclick="openOrderModal(${product.id})" title="Order Now">
+                            <i class="fas fa-bolt"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-meta">
+                        <span class="product-category">${product.category}</span>
+                        <span class="product-origin"><i class="fas fa-globe"></i> ${product.origin}</span>
+                    </div>
+                    <h3 class="product-name">${product.name}</h3>
+                    <p class="product-description">${product.description}</p>
+                    <div class="product-price-row">
+                        <div class="price-display">
+                            <span class="current-price" id="price-${product.id}">£${product.price.toFixed(2)}</span>
+                            ${product.oldPrice ? `<span class="old-price">£${product.oldPrice.toFixed(2)}</span>` : ''}
+                        </div>
+                        <div class="stock-status" id="stock-${product.id}">
+                            <i class="fas fa-${product.stock === 'in' ? 'check-circle' : product.stock === 'low' ? 'exclamation-circle' : 'times-circle'} ${product.stock === 'in' ? 'in-stock' : product.stock === 'low' ? 'low-stock' : 'out-stock'}"></i>
+                            <span>${product.stock === 'in' ? 'In Stock' : product.stock === 'low' ? 'Low Stock' : 'Out of Stock'}</span>
+                        </div>
+                    </div>
+                    <div class="product-footer">
+                        <button class="btn-add-cart" onclick="addToCart(${product.id})">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                        <button class="btn-order-now" onclick="openOrderModal(${product.id})">
+                            Order Now
+                        </button>
+                    </div>
+                </div>
+            `;
+            return card;
+        }
+
+        // Filter Products
+        function filterProducts(category) {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.textContent.toLowerCase().includes(category) || (category === 'all' && btn.textContent.includes('All'))) {
+                    btn.classList.add('active');
+                }
+            });
+            
+            const grid = document.getElementById('productGrid');
+            grid.style.opacity = '0';
+            setTimeout(() => {
+                renderProducts(category);
+                grid.style.opacity = '1';
+            }, 300);
+        }
+
+        // Admin Panel Functions
+        function toggleAdmin() {
+            document.getElementById('adminPanel').classList.toggle('open');
+        }
+
+        function populateAdminSelect() {
+            const select = document.getElementById('adminProductSelect');
+            select.innerHTML = products.map(p => 
+                `<option value="${p.id}">${p.name} - £${p.price.toFixed(2)}</option>`
+            ).join('');
+        }
+
+        function updateProduct() {
+            const productId = parseInt(document.getElementById('adminProductSelect').value);
+            const newPrice = parseFloat(document.getElementById('newPrice').value);
+            const stockStatus = document.getElementById('stockStatus').value;
+            const badge = document.getElementById('productBadge').value;
+            
+            if (!newPrice || newPrice <= 0) {
+                showNotification('Error', 'Please enter a valid price', 'error');
+                return;
+            }
+            
+            const product = products.find(p => p.id === productId);
+            if (product) {
+                product.price = newPrice;
+                product.stock = stockStatus;
+                if (badge) product.badge = badge;
+                
+                // Update UI
+                document.getElementById(`price-${productId}`).textContent = `£${newPrice.toFixed(2)}`;
+                const stockEl = document.getElementById(`stock-${productId}`);
+                const stockConfig = {
+                    'in': { icon: 'check-circle', class: 'in-stock', text: 'In Stock' },
+                    'low': { icon: 'exclamation-circle', class: 'low-stock', text: 'Low Stock' },
+                    'out': { icon: 'times-circle', class: 'out-stock', text: 'Out of Stock' }
+                };
+                const config = stockConfig[stockStatus];
+                stockEl.innerHTML = `
+                    <i class="fas fa-${config.icon} ${config.class}"></i>
+                    <span>${config.text}</span>
+                `;
+                
+                populateAdminSelect();
+                showNotification('Success', `Updated ${product.name} to £${newPrice.toFixed(2)}`, 'success');
+            }
+        }
+
+        // Chatbot Functions
+        function toggleChat() {
+            const chatWindow = document.getElementById('chatWindow');
+            chatWindow.classList.toggle('open');
+        }
+
+        function handleChatKeypress(e) {
+            if (e.key === 'Enter') sendMessage();
+        }
+
+        function quickReply(text) {
+            document.getElementById('chatInput').value = text;
+            sendMessage();
+        }
+
+        function sendMessage() {
+            const input = document.getElementById('chatInput');
+            const message = input.value.trim();
+            if (!message) return;
+            
+            const time = new Date().toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+            
+            addMessage(message, 'user', time);
+            input.value = '';
+            
+            setTimeout(() => {
+                const response = generateBotResponse(message);
+                addMessage(response, 'bot', new Date().toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' }));
+            }, 1000);
+        }
+
+        function addMessage(text, sender, time) {
+            const container = document.getElementById('chatMessages');
+            const message = document.createElement('div');
+            message.className = `message ${sender}`;
+            
+            let content = text;
+            if (sender === 'bot') {
+                content += `<span class="message-time">${time}</span>`;
+                // Add quick replies for common questions
+                if (text.includes('Shedda') || text.includes('price')) {
+                    content += `
+                        <div class="quick-replies">
+                            <span class="quick-reply" onclick="quickReply('Store hours')">Store hours</span>
+                            <span class="quick-reply" onclick="quickReply('Shipping cost')">Shipping cost</span>
+                        </div>
+                    `;
+                }
+            }
+            
+            message.innerHTML = content;
+            container.appendChild(message);
+            container.scrollTop = container.scrollHeight;
+            
+            // Save to localStorage
+            saveChatHistory();
+        }
+
+        function generateBotResponse(input) {
+            const lower = input.toLowerCase();
+            
+            if (lower.includes('shedda') || lower.includes('shadda') || lower.includes('bazin')) {
+                return "Our Shedda (Bazin Riche) is imported directly from Germany 🇩🇪. We have soft, medium, and super quality grades ranging from £45-£85 per yard. It's perfect for traditional boubou and modern agbada styles. Would you like to see our latest arrivals?";
+            }
+            else if (lower.includes('lace') || lower.includes('swiss') || lower.includes('french')) {
+                return "We specialize in Swiss Voile Lace (£65-£120/yard) and French Lace with intricate gold and silver embroidery. Our lace fabrics are perfect for wedding aso-ebi and special occasions. We also have beaded lace options. What event are you shopping for?";
+            }
+            else if (lower.includes('getzner') || lower.includes('brocade')) {
+                return "Getzner brocade is our premium Austrian fabric 🇦🇹, ranging from £85-£135 per yard. It's 100% cotton with raised woven patterns, ideal for grand occasions. We currently have royal blue, gold, purple, and black in stock. Which color interests you?";
+            }
+            else if (lower.includes('price') || lower.includes('cost') || lower.includes('how much')) {
+                return "Our pricing varies by collection:\n• Shedda: £45-£85/yard\n• Swiss Lace: £65-£120/yard\n• Getzner: £85-£135/yard\n• Wax Prints: £35-£40/yard\n• Veils: £15-£35/piece\n\nWe offer discounts for bulk orders over 10 yards. Would you like a specific quote?";
+            }
+            else if (lower.includes('location') || lower.includes('address') || lower.includes('where') || lower.includes('store')) {
+                return "We're located at 123 Brixton Market, London SW9 8LD 📍. We're open Monday-Saturday 10AM-7PM and Sunday 12PM-5PM. You can also reach us at +44 20 1234 5678. Would you like to book a personal appointment?";
+            }
+            else if (lower.includes('shipping') || lower.includes('delivery')) {
+                return "We ship nationwide and internationally!\n• London Same-Day: £10\n• UK Next-Day: £5\n• UK Standard (2-3 days): Free over £100\n• EU (3-5 days): £15\n• USA/Canada (5-7 days): £25\n\nAll fabrics are carefully packaged to prevent wrinkles.";
+            }
+            else if (lower.includes('veil') || lower.includes('hijab') || lower.includes('scarf')) {
+                return "Our veil collection includes premium chiffon (£15-£25), silk (£30-£35), and cotton hijabs. We have instant hijabs, wrap styles, and underscarf sets. All are selected for modesty and comfort. We also have prayer sets with matching bags. 🧕";
+            }
+            else if (lower.includes('wax') || lower.includes('ankara')) {
+                return "We carry authentic Holland Wax (Vlisco) and premium African prints at £35-£40 for 6 yards. Perfect for dresses, skirts, and headwraps. New designs arrive weekly from Amsterdam and Ghana! 🎨";
+            }
+            else if (lower.includes('hello') || lower.includes('hi') || lower.includes('salam') || lower.includes('as-salam')) {
+                return "Wa alaykumu as-salam! ☺️ Welcome to Hajia Kande's Collection. How may I assist you today? Are you looking for fabric for a wedding, Eid celebration, or regular wear?";
+            }
+            else if (lower.includes('order') || lower.includes('buy')) {
+                return "You can order directly through our website by clicking 'Order Now' on any product, visit our London store, or call us at +44 20 1234 5678. We accept bank transfer, card payments, and PayPal. Which fabric would you like to order?";
+            }
+            else if (lower.includes('hour') || lower.includes('open')) {
+                return "Our London store hours are:\n• Monday-Saturday: 10:00 AM - 7:00 PM\n• Sunday: 12:00 PM - 5:00 PM\n\nWe also offer virtual consultations via WhatsApp video call outside these hours by appointment.";
+            }
+            else {
+                return "Thank you for your message! For specific fabric recommendations, could you tell me:\n1. What occasion is it for?\n2. Do you prefer traditional or modern styles?\n3. What's your budget range?\n\nOr would you prefer to speak with Hajia Kande directly?";
+            }
+        }
+
+        function saveChatHistory() {
+            const messages = document.getElementById('chatMessages').innerHTML;
+            localStorage.setItem('hajiaChat', messages);
+        }
+
+        function loadChatHistory() {
+            const saved = localStorage.getItem('hajiaChat');
+            if (saved) {
+                document.getElementById('chatMessages').innerHTML = saved;
+            }
+        }
+
+        // Order Modal Functions
+        function openOrderModal(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+            
+            currentOrderProduct = product;
+            orderQuantity = 1;
+            
+            const modal = document.getElementById('orderModal');
+            const summary = document.getElementById('orderSummary');
+            
+            summary.innerHTML = `
+                <img src="${product.image}" alt="${product.name}" class="order-product-image">
+                <div class="order-product-details">
+                    <h3>${product.name}</h3>
+                    <p><i class="fas fa-tag"></i> £${product.price.toFixed(2)} per yard</p>
+                    <p><i class="fas fa-globe"></i> ${product.origin}</p>
+                    <p><i class="fas fa-palette"></i> ${product.category}</p>
+                </div>
+            `;
+            
+            updateModalTotal();
+            modal.classList.add('active');
+        }
+
+        function closeOrderModal() {
+            document.getElementById('orderModal').classList.remove('active');
+            currentOrderProduct = null;
+        }
+
+        function changeQty(delta) {
+            orderQuantity = Math.max(1, orderQuantity + delta);
+            document.getElementById('qtyDisplay').textContent = orderQuantity;
+            updateModalTotal();
+        }
+
+        function updateModalTotal() {
+            if (!currentOrderProduct) return;
+            const shipping = document.getElementById('collectionMethod').value === 'shipping' ? 5 : 0;
+            const total = (orderQuantity * currentOrderProduct.price) + shipping;
+            document.getElementById('modalTotal').textContent = `£${total.toFixed(2)}`;
+        }
+
+        function updateTotal() {
+            updateModalTotal();
+            const method = document.getElementById('collectionMethod').value;
+            const addressGroup = document.getElementById('addressGroup');
+            if (method === 'pickup') {
+                addressGroup.style.opacity = '0.5';
+                addressGroup.querySelector('textarea').required = false;
+            } else {
+                addressGroup.style.opacity = '1';
+                addressGroup.querySelector('textarea').required = true;
+            }
+        }
+
+        function submitOrder(e) {
+            e.preventDefault();
+            
+            const btn = e.target.querySelector('.submit-order-btn');
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '<span class="loading"></span> Processing...';
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                showNotification('Order Placed!', `Thank you! Your order for ${currentOrderProduct.name} has been received. We'll contact you shortly to confirm.`, 'success');
+                closeOrderModal();
+                btn.innerHTML = originalText;
+                btn.disabled = false;
+                
+                cart.push({...currentOrderProduct, qty: orderQuantity});
+                updateCartCount();
+            }, 2000);
+        }
+
+        // Cart Functions
+        function addToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            if (product) {
+                cart.push(product);
+                updateCartCount();
+                showNotification('Added to Cart', `${product.name} has been added to your cart`, 'success');
+            }
+        }
+
+        function updateCartCount() {
+            document.getElementById('cartCount').textContent = cart.length;
+        }
+
+        function toggleCart() {
+            if (cart.length === 0) {
+                showNotification('Cart Empty', 'Your shopping cart is empty', 'error');
+            } else {
+                showNotification('Cart', `You have ${cart.length} items (£${cart.reduce((a,b) => a + b.price, 0).toFixed(2)}). Checkout coming soon!`, 'success');
+            }
+        }
+
+        function quickView(productId) {
+            const product = products.find(p => p.id === productId);
+            showNotification(product.name, `${product.description} - £${product.price.toFixed(2)} | Stock: ${product.stock}`, 'success');
+        }
+
+        // Notification System
+        function showNotification(title, text, type = 'success') {
+            const notif = document.getElementById('notification');
+            document.getElementById('notificationTitle').textContent = title;
+            document.getElementById('notificationText').textContent = text;
+            notif.className = `notification ${type} show`;
+            
+            setTimeout(() => {
+                notif.classList.remove('show');
+            }, 4000);
+        }
+
+        // Close modal on outside click
+        window.onclick = function(event) {
+            const modal = document.getElementById('orderModal');
+            if (event.target === modal) {
+                closeOrderModal();
+            }
+        }
+
+        // Smooth scroll for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
